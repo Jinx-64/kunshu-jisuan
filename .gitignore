@@ -1,0 +1,13 @@
+# Local Netlify folder
+.netlify
+.netlify-tools/
+.npm-cache/
+.pnpm-home/
+.pnpm-store/
+.agents/
+bundle_count.sqlite
+database.md
+init_database.py
+schema.sql
+supabase_schema.sql
+supabase_reset_schema.sql
